@@ -14,13 +14,13 @@ in
     fd        # fast find
     fzf       # fuzzy finder
     jq        # json on the command line
+    yq-go
+    gnumake
     lazygit
     neovim
     nodejs_24
     (yarn.override { nodejs = nodejs_24; })
     kubectx
-    kubectl
-    flux
     uv
     go
     golangci-lint
@@ -28,6 +28,22 @@ in
     # the font everything renders in
     nerd-fonts.hack
     mongosh
+
+    #github actions
+    act
+    actionlint
+    zizmor
+    shellcheck
+    yamllint
+    gh
+
+    #Infrastructure
+    opentofu
+    awscli2
+    kubectl
+    kubernetes-helm
+    kind
+    fluxcd
   ];
   fonts.fontconfig.enable = true;
   home.sessionVariables.EDITOR = "nvim";
